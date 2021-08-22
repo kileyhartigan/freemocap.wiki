@@ -1,5 +1,35 @@
-Welcome to the freemocap wiki!
+8/01/21
 
-Here is an explanation of what you need to have installed on your system before trying to install freemocap. 
+# Install Anaconda
+You must have anaconda. Here's a tutorial on how to [[Install Anaconda]].
+
+---
+
+# Install CUDA
+In order to use OpenPose on your computer, you must have CUDA...[[Install CUDA]].
+
+---
+
+# Install OpenPose (Windows Portable Demo)
+Now for the hard-ish part...[[Installing OpenPose]].
+
+---
+
+# Verify OpenPose Installation by Running OpenPose
+I welcome you to follow my delightful experience doing this....[[Try to Run Openpose]].
+
+---
+# Install FreeMoCap 
+Yay! Now that you've taken care of the prerequisites, you can now Install freemocap! 
+
+Here's the [GitHub Repository for FreeMoCap](https://github.com/jonmatthis/freemocap). 
+
+Here's a screen recording video of me doing all this....(insert youtube link or something)
+
+Or...
+
+Simply follow these instructions....[[Install Freemocap]]
+
+
 
 
