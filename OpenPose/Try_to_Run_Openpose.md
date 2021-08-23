@@ -1,4 +1,4 @@
-Going off the [Windows Portable Demo Instructions](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/installation/0_index.md#windows-portable-demo) from the Installation Guide ([[Installing OpenPose#Step 4b Install OpenPose Attempt 2]]) and reading the quick start guide:
+Going off the [Windows Portable Demo Instructions](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/installation/0_index.md#windows-portable-demo) from the Installation Guide [[Installing_OpenPose]] and reading the quick start guide:
 ![[Pasted image 20210428161849.png]]
 left my programming noob brain spinning. Starting with the second sentence...the seemingly simple part where you need to ensure you're in the correct root directory of the project (i.e the openpose folder)
 

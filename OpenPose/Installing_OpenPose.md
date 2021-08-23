@@ -2,11 +2,11 @@ OpenPose can be a beast and it's not that intuitive (especially for programming 
 
 I have a windows machine, so I'm going to discuss my process with that. 
 
-### Step 1: [[What the heck is a NVIDIA GPU]] 
+### Step 1: Figure out your computers [[NVIDIA GPU]] situation, download it if you need to. 
 
 ---
 
- ### Step 2: [[Install CUDA]]
+ ### Step 2: [[Install_CUDA]]
 
 ---
 
@@ -37,13 +37,13 @@ Doing that lead to this problem:
 
 Where my system just kept failing and retrying to open/run/extract that getbasemodels.bat file. 
 
-So begins the [[Models folder manual override]] saga, we manually went around it (somehow, I don't understand) by downloading the zip file from the internet!
+So begins the [[Models_folder_manual_override]] saga, we manually went around it (somehow, I don't understand) by downloading the zip file from the internet!
 
 After doing that manual override, I finally had OpenPose on my system. 
 
 ---
 ### Once you have OpenPose installed... 
-[[Try to Run Openpose]]
+[[Try_to_Run_Openpose]]
 
 
 #gpu
