@@ -2,7 +2,7 @@ OpenPose can be a beast and it's not that intuitive (especially for programming 
 
 I have a windows machine, so I'm going to discuss my process with that. 
 
-### Step 1: Figure out your computers [[NVIDIA GPU]] situation, download it if you need to. 
+### Step 1: Figure out your computers [[NVIDIA_GPU]] situation, download it if you need to. 
 
 ---
 
