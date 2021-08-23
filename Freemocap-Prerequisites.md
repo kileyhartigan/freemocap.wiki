@@ -28,7 +28,7 @@ Here's a screen recording video of me doing all this....(insert youtube link or 
 
 Or...
 
-Simply follow these instructions....[[Install_Freemocap]]
+Simply follow these instructions....[[Install-Freemocap]]
 
 
 
