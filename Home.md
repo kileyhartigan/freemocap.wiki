@@ -1,3 +1,3 @@
 Welcome to the freemocap wiki!
 
-test test
+[[freemocap prerequisites]]
