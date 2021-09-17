@@ -7,10 +7,9 @@
         "id": "2e4d53b21318521a",
         "type": "leaf",
         "state": {
-          "type": "markdown",
+          "type": "image",
           "state": {
-            "file": "Install-Freemocap.md",
-            "mode": "source"
+            "file": "documentation_images/Pasted image 20210803115117.png"
           }
         }
       }
@@ -52,7 +51,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 388
   },
   "right": {
     "id": "3817eab483b9d4ae",
@@ -68,7 +67,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Install-Freemocap.md",
+                "file": "documentation_images/Pasted image 20210803115117.png",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -88,10 +87,11 @@
   },
   "active": "2e4d53b21318521a",
   "lastOpenFiles": [
+    "documentation_images/Pasted image 20210803115117.png",
+    "documentation_images/Pasted image 20210803115117 1 1.png",
     "Install-Freemocap.md",
     "Install-Anaconda.md",
     "Pasted image 20210803115117.png",
-    "documentation_images/Pasted image 20210803115117.png",
     "Freemocap-Prerequisites.md",
     "Home.md"
   ]
