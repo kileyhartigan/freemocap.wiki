@@ -7,9 +7,10 @@
         "id": "2e4d53b21318521a",
         "type": "leaf",
         "state": {
-          "type": "image",
+          "type": "markdown",
           "state": {
-            "file": "documentation_images/Pasted image 20210803115117.png"
+            "file": "Install-Freemocap.md",
+            "mode": "source"
           }
         }
       }
@@ -67,7 +68,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "documentation_images/Pasted image 20210803115117.png",
+                "file": "Install-Freemocap.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -87,9 +88,9 @@
   },
   "active": "2e4d53b21318521a",
   "lastOpenFiles": [
+    "Install-Freemocap.md",
     "documentation_images/Pasted image 20210803115117.png",
     "documentation_images/Pasted image 20210803115117 1 1.png",
-    "Install-Freemocap.md",
     "Install-Anaconda.md",
     "Pasted image 20210803115117.png",
     "Freemocap-Prerequisites.md",
