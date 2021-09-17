@@ -1,6 +1,6 @@
 ### Step 1:
 Open anaconda navigator and select the omcwebcam environment:
-![[Pasted image 20210507151407.png]]
+![](Pasted%20image%2020210507151407.png)
 
 
 ### Step 2:
