@@ -1,3 +1,7 @@
 Welcome to the freemocap wiki!
 
-test test
+Need some instructions on how to start? Try these :)
+
+[[Freemocap Prerequisites]]
+
+[[Install Freemocap]]
