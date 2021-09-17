@@ -21,7 +21,7 @@ If you don't know what a virtual environment is, that's okay, because I didn't a
 Within the Anaconda Prompt, type:
 `conda create -n freemocap-env python=3.7`
 Let it do its thing after this, you'll likely have to type the letter 'y' at some point to tell it to proceede.
-![](Pasted%20image%2020210803115831%201.png)
+![](documentation_images/Pasted%20image%2020210803115831.png)
 
 **Notice "(base)" in the photo above, that tells you you're starting in the right place within the Anaconda Prompt**
 
