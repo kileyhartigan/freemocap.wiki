@@ -18,12 +18,15 @@ pull most recent changes from git hub desktop
 
 ### Step 4 (start here) :
 launch vscode from aniconda navigator 
+
 ![](documentation_images/Pasted%20image%2020210507151803.png)
 
 It should open up all the openmocap files:
+
 ![](documentation_images/Pasted%20image%2020210507152047.png)
 
 Verify that the environment is the omcwebcam environment:
+
 ![](documentation_images/Pasted%20image%2020210507151901.png)
 
 ### Step 5: Alter anipose code...only needs to be done once, ask Aaron. 
@@ -32,14 +35,18 @@ Alter anipose code to pull out the charucco board data array (already done, shou
 ### Step 6: Run the thing that makes the webcams work. 
 Select the "runme_freemocap.py" file and run it (run>start debugging). See [[Configure vscode debugger]] if there's an issue with the debugger. 
 You should see a little feather icon pop up on the programs bar at the very bottom of your computer:
+
 ![](documentation_images/Pasted%20image%2020210507152602.png)
 
 clicking that brings up:
+
 ![](documentation_images/Pasted%20image%2020210507152706.png)
 
 ### Step 7: Camera Setup
 Select cameras and set up the settings:
+
 ![[Pasted image 20210507154205.png]]
+
 Selecting the cameras and pressing "submit" will bring up this:
 
 ![](documentation_images/Pasted%20image%2020210507154106.png)
