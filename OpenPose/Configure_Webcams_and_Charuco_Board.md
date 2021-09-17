@@ -5,7 +5,9 @@ Open anaconda navigator and select the omcwebcam environment:
 
 ### Step 2:
 install then launch the cmd.exe within the anaconda navigator
+
 ![](documentation_images/Pasted%20image%2020210507151441.png)
+
 install some packages 
 `pip install rich` 
 `pip install aniposelib`
