@@ -10,7 +10,7 @@ Yay! You've made it this far. For me, this was a major accomplishment.
 Open Anaconda Navigator (I do this using my start menu, just typing in Anaconda Navigator and selecting it). 
 This usually takes at least a minute or two to open on my computer. 
 Once you're in, it should look like the photo below:
-![](Pasted%20image%2020210803115117.png)
+![](documentation_images/Pasted%20image%2020210803115117.png)
 
 If this is the first time you've ever opened an Anaconda Prompt from Anaconda Navigator, under the CMD.exe Prompt Icon (highlighted above), that button will say "Install". For the first time use, you'll click "Install". Each time after that, you'll see "Launch", like you do in the photo above. 
 
