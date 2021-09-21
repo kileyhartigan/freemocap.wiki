@@ -1,9 +1,12 @@
 Here are a couple errors that may indicate for you to try this models folder manual override: 
-This one is from trying to run `bin\\OpenPoseDemo.exe` in the powershell (step 4 of the windows portable demo discussed in [[Installing OpenPose#Step 4b Install OpenPose Version 2]])
-![[Pasted image 20210428201002.png]]
+This one is from trying to run `bin\\OpenPoseDemo.exe` in the powershell (step 4 of the windows portable demo discussed in
+[Installing_OpenPose](Installing_OpenPose.md)
+
+![](Pasted%20image%2020210428201002%201.png)
 
 This one is from step 3 of the windows portable demo, when you try to extract the models from the downloaded openpose.zip folder. 
-![https://cdn.discordapp.com/attachments/831561212805513216/837719592804941824/unknown.png](https://cdn.discordapp.com/attachments/831561212805513216/837719592804941824/unknown.png)
+
+![](Screen%20Shot%202021-09-21%20at%2012.19.14%20PM.png)
 
 If you're having trouble downloading the models...here are links to download the models directly from the internet. 
 
@@ -12,4 +15,4 @@ If you're having trouble downloading the models...here are links to download the
 
 I downloaded the correct models folder for the version of openpose I was testing out. I went into my original openpose folder and deleted the models folder in there, then dragged and dropped the newly downloaded models folder to replace it. 
 
-I then moved on to step 4 in the Windows Portable Demo [[Installing OpenPose#Try to Run Openpose]]
+I then moved on to step 4 in the Windows Portable Demo [Try_to_Run_Openpose](Try_to_Run_Openpose.md)

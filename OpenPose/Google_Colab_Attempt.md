@@ -6,6 +6,7 @@ Here's the links I tried:
 [Openpose from youtube video](https://colab.research.google.com/drive/1VDjRLKAu9KLQky0gv4RLJjeH6NRPiWXy)
 
 I consistently couldn't get openpose to install on google colab...
-![[Pasted image 20210525144442.png]]
 
-Conveniently, google came out with [[Extracting Segment Data and Calculating Angles]]! Hooray, which allows us to perhaps not need openpose anymore ????
+![](Pasted%20image%2020210525144442%201.png)
+
+Conveniently, google came out with Mediapipe! Hooray, which allows us to perhaps have another option besides OpenPose ????

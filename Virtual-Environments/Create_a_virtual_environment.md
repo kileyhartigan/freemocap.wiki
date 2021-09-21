@@ -18,10 +18,10 @@ ex:
 
 environment location: C:\Users\kiley\Anaconda3\envs\mocap
 
-follow that path in your file navigator and you'll find the folder containing your venv. In that folder lives many things, one of which is the version of the python.exe that's specific to that environment, which Jon says is important. 
+follow that path in your file navigator and you'll find the folder containing your venv. In that folder lives many things, one of which is the version of the python.exe that's specific to that environment.
 
 
 
-#Venv 
+#Venv
 #conda
-#Python 
+#Python

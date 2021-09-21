@@ -2,11 +2,11 @@ OpenPose can be a beast and it's not that intuitive (especially for programming 
 
 I have a windows machine, so I'm going to discuss my process with that. 
 
-### Step 1: Figure out your computers [[NVIDIA_GPU]] situation, download it if you need to. 
+### Step 1: Figure out your computers [NVIDIA_GPU](NVIDIA_GPU.md) situation, download it if you need to. 
 
 ---
 
- ### Step 2: [[Install_CUDA]]
+ ### Step 2: [Install_CUDA](Install_CUDA.md)
 
 ---
 
@@ -22,7 +22,8 @@ or
 Hopefully that will work, but in the very likely event you run into issues, keep reading.
 
 I'm kept getting this error, which was eventually resolved by manually overriding the models folder download (see step 4b below)
-![[Pasted image 20210428201002.png]]
+
+![](Pasted%20image%2020210428201002%202.png)
 
 ---
 ### Step 4b: Install OpenPose : Attempt 2
@@ -30,20 +31,22 @@ I'm kept getting this error, which was eventually resolved by manually overridin
 I'm going to walk through my experience following these [Windows Portable Demo Instructions](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/installation/0_index.md#windows-portable-demo "https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/installation/0_index.md#windows-portable-demo")
 
 Following those steps was pretty self explanatory for me until I got to step 3, reading the instructions file within the openpose downloaded folder, where it tells you to:
-![[Pasted image 20210430144622.png]]
+
+![](Pasted%20image%2020210430144622%201.png)
 
 Doing that lead to this problem:
-![https://cdn.discordapp.com/attachments/831561212805513216/837719592804941824/unknown.png](https://cdn.discordapp.com/attachments/831561212805513216/837719592804941824/unknown.png)
+
+![](Screen%20Shot%202021-09-21%20at%2012.25.26%20PM.png)
 
 Where my system just kept failing and retrying to open/run/extract that getbasemodels.bat file. 
 
-So begins the [[Models_folder_manual_override]] saga, we manually went around it (somehow, I don't understand) by downloading the zip file from the internet!
+So begins the [Models_folder_manual_override](Models_folder_manual_override.md)saga, we manually went around it (somehow) by downloading the zip file from the internet!
 
 After doing that manual override, I finally had OpenPose on my system. 
 
 ---
 ### Once you have OpenPose installed... 
-[[Try_to_Run_Openpose]]
+[Try_to_Run_Openpose](Try_to_Run_Openpose.md)
 
 
 #gpu

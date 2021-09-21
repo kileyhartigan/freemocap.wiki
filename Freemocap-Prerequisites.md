@@ -1,22 +1,22 @@
 8/01/21
 
 # Install Anaconda
-You must have anaconda. Here's a tutorial on how to [[Install Anaconda]].
+You must have anaconda. Here's a tutorial on how to [Install Anaconda](Install-Anaconda.md).
 
 ---
 
 # Install CUDA
-In order to use OpenPose on your computer, you must have CUDA...[[Install_CUDA]].
+In order to use OpenPose on your computer, you must have CUDA...[Install CUDA](Install_CUDA.md).
 
 ---
 
 # Install OpenPose (Windows Portable Demo)
-Now for the hard-ish part...[[Installing_OpenPose]].
+Now for the hard-ish part...[Installing OpenPose](Installing_OpenPose.md).
 
 ---
 
 # Verify OpenPose Installation by Running OpenPose
-I welcome you to follow my delightful experience doing this....[[Try_to_Run_Openpose]].
+I welcome you to follow my delightful experience doing this....[Try to Run OpenPose](Try_to_Run_OpenPose.md).
 
 ---
 # Install FreeMoCap 
@@ -28,7 +28,7 @@ Here's a screen recording video of me doing all this....(insert youtube link or 
 
 Or...
 
-Simply follow these instructions....[[Install-Freemocap]]
+Simply follow these instructions....[Install Freemocap](Install-Freemocap.md)
 
 
 
