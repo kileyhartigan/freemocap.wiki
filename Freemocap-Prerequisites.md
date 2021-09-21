@@ -1,7 +1,7 @@
 8/01/21
 
 # Install Anaconda
-You must have anaconda. Here's a tutorial on how to [Install Anaconda](Install-Anaconda.md).
+You must have anaconda. Here's a tutorial on how to [Install Anaconda](Install-Anaconda).
 
 ---
 
