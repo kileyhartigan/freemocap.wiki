@@ -6,12 +6,12 @@ You must have anaconda. Here's a tutorial on how to [Install Anaconda](Install-A
 ---
 
 # Install CUDA
-In order to use OpenPose on your computer, you must have CUDA...[Install CUDA](Install_CUDA).
+In order to use OpenPose on your computer, you must have CUDA...[Install CUDA](Install_CUDA.md).
 
 ---
 
 # Install OpenPose (Windows Portable Demo)
-Now for the hard-ish part...[Installing OpenPose](Installing_OpenPose).
+Now for the hard-ish part...[Installing OpenPose](Installing_OpenPose.md).
 
 ---
 
