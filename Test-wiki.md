@@ -1,5 +1,5 @@
 This is a test image for wiki
-![](documentation_images/Fisher%20Towers%20Sunset_Moment(8).jpg)
+![](Fisher%20Towers%20Sunset_Moment(8).jpg)
 
 That image's file path is :
 
