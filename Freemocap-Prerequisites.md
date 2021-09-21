@@ -1,7 +1,7 @@
 8/01/21
 
 # Install Anaconda
-You must have anaconda. Here's a tutorial on how to [Install Anaconda](Install-Anaconda.md).
+You must have anaconda. Here's a tutorial on how to [Install Anaconda](freemocap.wiki/Install-Anaconda.md).
 
 ---
 
@@ -28,7 +28,7 @@ Here's a screen recording video of me doing all this....(insert youtube link or 
 
 Or...
 
-Simply follow these instructions....[Install Freemocap](Install-Freemocap.md)
+Simply follow these instructions....[Install Freemocap](freemocap.wiki/Install-Freemocap.md)
 
 
 

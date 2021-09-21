@@ -3,7 +3,7 @@
 # Install Freemocap
 Yay! You've made it this far. For me, this was a major accomplishment.
 
-**Remember, you have to have done everything in [Freemocap-Prerequisites](Freemocap-Prerequisites.md) before installing freemocap**
+**Remember, you have to have done everything in [Freemocap-Prerequisites](freemocap.wiki/Freemocap-Prerequisites.md) before installing freemocap**
 
 ---
 ## Step 1: Open an Anaconda Prompt from your base environment
