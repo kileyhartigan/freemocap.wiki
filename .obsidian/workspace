@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "OpenPose/Configure_Webcams_and_Charuco_Board.md",
+            "file": "Test wiki.md",
             "mode": "source"
           }
         }
@@ -68,7 +68,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "OpenPose/Configure_Webcams_and_Charuco_Board.md",
+                "file": "Test wiki.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -88,15 +88,15 @@
   },
   "active": "f169200c4063222c",
   "lastOpenFiles": [
+    "Test wiki.md",
+    "Screen Shot 2021-09-21 at 4.38.10 PM.png",
+    "Install-Freemocap.md",
     "OpenPose/Configure_Webcams_and_Charuco_Board.md",
     "OpenPose/Google_Colab_Attempt.md",
     "OpenPose/Install_CUDA.md",
     "OpenPose/Installing_OpenPose.md",
     "OpenPose/Models_folder_manual_override.md",
     "OpenPose/NVIDIA_GPU.md",
-    "OpenPose/Try_to_Run_Openpose.md",
-    "Virtual-Environments/Create_a_virtual_environment.md",
-    "Venv.md",
-    "Freemocap-Prerequisites.md"
+    "OpenPose/Try_to_Run_Openpose.md"
   ]
 }
