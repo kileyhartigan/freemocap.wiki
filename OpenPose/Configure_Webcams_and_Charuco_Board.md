@@ -33,7 +33,7 @@ Verify that the environment is the omcwebcam environment:
 Alter anipose code to pull out the charucco board data array (already done, shouldn't have to do it again)
 
 ### Step 6: Run the thing that makes the webcams work. 
-Select the "runme_freemocap.py" file and run it (run>start debugging). See [Configure vscode debugger](Configure%20vscode%20debugger) if there's an issue with the debugger. 
+Select the "runme_freemocap.py" file and run it (run>start debugging). See [Configure vscode debugger](Configure_vscode_debugger) if there's an issue with the debugger. 
 You should see a little feather icon pop up on the programs bar at the very bottom of your computer:
 
 ![](documentation_images/Pasted%20image%2020210507152602.png)
