@@ -3,7 +3,7 @@
 # Install Freemocap
 Yay! You've made it this far. For me, this was a major accomplishment.
 
-**Remember, you have to have done everything in [Freemocap-Prerequisites](freemocap.wiki/Freemocap-Prerequisites.md) before installing freemocap**
+**Remember, you have to have done everything in [Freemocap-Prerequisites](freemocap.wiki/Freemocap-Prerequisites) before installing freemocap**
 
 ---
 ## Step 1: Open an Anaconda Prompt from your base environment
@@ -18,7 +18,7 @@ If this is the first time you've ever opened an Anaconda Prompt from Anaconda Na
 ---
 ## Step 2: Create a freemocap virtual environment 
 If you don't know what a virtual environment is, that's okay, because I didn't at first either. Here is some more info...
-[Create a virtual environment](Create_a_virtual_environment.md)
+[Create a virtual environment](Create_a_virtual_environment)
 
 Within the Anaconda Prompt, type:
 `conda create -n freemocap-env python=3.7`
@@ -59,7 +59,7 @@ Still in the Anaconda Prompt...execute
 ![](documentation_images/Pasted%20image%2020210803121207.png)
 
 Which pops up this delightful little guy:
-![](Pasted%20image%2020210803121244.png)
+![](documentation_images/Pasted%20image%2020210803121244.png)
 I selected the 'Save File Paths and Proceed' Option. 
 
 ## Step 6: Configure Webcams and Charuco Board
@@ -67,6 +67,6 @@ Once you see this dialogue box, you're in great shape!
 
 ![](documentation_images/Pasted%20image%2020210803122514.png)
 
-It means things are working so far and now you get to [Configure Webcams and Charuco Board](Configure_Webcams_and_Charuco_Board.md) !
+It means things are working so far and now you get to [Configure Webcams and Charuco Board](Configure_Webcams_and_Charuco_Board) !
 
 ---
