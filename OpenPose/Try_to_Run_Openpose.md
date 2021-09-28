@@ -10,7 +10,7 @@ The OpenPose folder is the one you already downloaded in step 2 of the
 - Move that unzipped openpose folder to you :C\ directory 
 - Once it's in your :C\ directory, open powershell from within that folder (see below)
 
-Here's a way I found out how to [[open_a_powershell_within_a_folder]]:
+Here's a way I found out how to open_a_powershell_within_a_folder:
 
 ![](documentation_images/Pasted%20image%2020210428201939%201.png)
 
